@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Заявка на собаку из приюта «Верный друг».">
+  <title>Заявка — Верный друг</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="index.html">Верный друг</a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <ul class="site-nav__list">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="catalog.html">Собаки</a></li>
+          <li><a href="product.html">Карточка</a></li>
+          <li><a href="order.html" class="site-nav__link--active">Заявка</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+          <li><a href="index.html#popular">Часто просматриваемые</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <h1>Заявка на собаку</h1>
+
+      <form class="order-form" id="order-form" action="#" method="post">
+        <div class="order-form__field">
+          <label class="order-form__label" for="order-name">Имя *</label>
+          <input class="order-form__input" id="order-name" name="name" type="text" minlength="2" maxlength="50" autocomplete="name" required>
+        </div>
+
+        <div class="order-form__field">
+          <label class="order-form__label" for="order-email">E-mail *</label>
+          <input class="order-form__input" id="order-email" name="email" type="email" placeholder="name@example.ru" autocomplete="email" required>
+        </div>
+
+        <div class="order-form__field">
+          <label class="order-form__label" for="order-phone">Телефон *</label>
+          <input class="order-form__input" id="order-phone" name="phone" type="tel" inputmode="tel" placeholder="+7 900 000-00-00" pattern="\+7[0-9]{10}" autocomplete="tel" required>
+        </div>
+
+        <div class="order-form__field">
+          <label class="order-form__label" for="order-dog">Собака *</label>
+          <select class="order-form__select" id="order-dog" name="dog" required>
+            <option value="">Выберите собаку</option>
+            <option value="milo">Мило</option>
+            <option value="luna">Луна</option>
+            <option value="rex">Рекс</option>
+            <option value="bella">Белла</option>
+          </select>
+        </div>
+
+        <div class="order-form__field">
+          <label class="order-form__label" for="order-comment">Комментарий</label>
+          <textarea class="order-form__textarea" id="order-comment" name="comment" rows="4" maxlength="300" placeholder="Расскажите о себе"></textarea>
+        </div>
+
+        <label class="order-form__checkbox" for="order-agreement">
+          <input id="order-agreement" name="agreement" type="checkbox" required>
+          Согласен на обработку данных *
+        </label>
+
+        <p class="form-message" id="form-message" hidden>Заявка отправлена.</p>
+
+        <div class="order-form__actions">
+          <button class="button" type="submit">Отправить</button>
+          <a class="button button--secondary" href="catalog.html">Назад к собакам</a>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container"><p>Приют «Верный друг» — учебный проект</p></div>
+  </footer>
+
+  <a class="to-top" href="#" aria-label="Наверх">↑</a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
