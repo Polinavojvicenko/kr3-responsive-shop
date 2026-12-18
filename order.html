@@ -9,25 +9,33 @@
   <link rel="stylesheet" href="css/responsive.css">
 </head>
 <body>
+  <a class="skip-link" href="#main">Перейти к основному содержимому</a>
+
   <header class="site-header">
-    <div class="container">
+    <div class="container site-header__inner">
       <a class="logo" href="index.html">Верный друг</a>
-      <nav class="site-nav" aria-label="Основная навигация">
-        <ul class="site-nav__list">
-          <li><a href="index.html">Главная</a></li>
-          <li><a href="catalog.html">Собаки</a></li>
-          <li><a href="product.html">Карточка</a></li>
-          <li><a href="order.html" class="site-nav__link--active">Заявка</a></li>
-          <li><a href="contacts.html">Контакты</a></li>
-          <li><a href="index.html#popular">Часто просматриваемые</a></li>
-        </ul>
-      </nav>
+
+      <details class="site-nav__details">
+        <summary class="site-nav__summary">
+          <span class="nav-toggle">Меню</span>
+        </summary>
+        <nav class="site-nav" aria-label="Основная навигация">
+          <ul class="site-nav__list">
+            <li><a href="index.html" class="site-nav__link">Главная</a></li>
+            <li><a href="catalog.html" class="site-nav__link">Собаки</a></li>
+            <li><a href="product.html" class="site-nav__link">Карточка</a></li>
+            <li><a href="order.html" class="site-nav__link site-nav__link--active">Заявка</a></li>
+            <li><a href="contacts.html" class="site-nav__link">Контакты</a></li>
+            <li><a href="index.html#popular" class="site-nav__link">Часто просматриваемые</a></li>
+          </ul>
+        </nav>
+      </details>
     </div>
   </header>
 
-  <main class="section">
+  <main id="main" class="section">
     <div class="container">
-      <h1>Заявка на собаку</h1>
+      <h1 class="section__title">Заявка на собаку</h1>
 
       <form class="order-form" id="order-form" action="#" method="post">
         <div class="order-form__field">
@@ -77,7 +85,9 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container"><p>Приют «Верный друг» — учебный проект</p></div>
+    <div class="container site-footer__inner">
+      <p>Приют «Верный друг» — учебный проект</p>
+    </div>
   </footer>
 
   <a class="to-top" href="#" aria-label="Наверх">↑</a>
